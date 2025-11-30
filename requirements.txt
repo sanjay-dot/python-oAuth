@@ -1,0 +1,32 @@
+# FastAPI Framework
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
+
+# Database & ORM
+SQLAlchemy==2.0.28
+alembic==1.13.1
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Security: Password Hashing (bcrypt)
+passlib[bcrypt]==1.7.4
+
+# Security: JWT Tokens
+python-jose[cryptography]==3.3.0
+cryptography==42.0.5
+
+# SSO / OAuth2 / OIDC
+authlib==1.3.0
+httpx==0.27.0
+
+# Pydantic (FastAPI uses it)
+pydantic==2.6.3
+pydantic-settings==2.2.1
+
+# Utils
+python-multipart==0.0.9
+
+# Testing (Optional)
+pytest==8.1.1
+requests==2.31.0
